@@ -8,4 +8,4 @@ The one with the most correct answers will be the winner.
 To use RandomBot, you need to invite it to your server from [here](https://discord.com/oauth2/authorize?client_id=1035666318613037217&permissions=268436632&scope=bot).<br>
 In the next tutorial we will see how to create your first quiz game. <br>
 
-<a href="../How-to-create-a-quiz-game" style="display: inline-block; padding: 3px 20px; background-color: #007bff; color: #fff; text-decoration: none; border: none; border-radius: 4px;">Next ></a>
+<a href="../wiki/How-to-create-a-quiz-game" style="display: inline-block; padding: 3px 20px; background-color: #007bff; color: #fff; text-decoration: none; border: none; border-radius: 4px;">Next ></a>
