@@ -7,8 +7,8 @@ To configure RandomBot go to the [dashboard](https://random-bot-seven.vercel.app
 ## Commands Configuration
 
 You can enable or disable any command you want, you can set permissions to a command or add roles that have permission to use it and you can also ban members from using a command.
-<a href="./Commands Configuration" style="display: inline-block; padding: 3px 20px; background-color: #007bff; color: #fff; text-decoration: none; border: none; border-radius: 4px;">More Info</a>
+<a href="https://github.com/RandomX12/RandomBot/tree/release-1.2.0/docs/3.%20Configurations/Commands%20Configuration" style="display: inline-block; padding: 3px 20px; background-color: #007bff; color: #fff; text-decoration: none; border: none; border-radius: 4px;">More Info</a>
 
 ## Quiz Configuration
 
-There are many things you can change in the quiz game, you can make the bot create a new channel for every new game and manage it automatically. You can change when the game should start and you can also assign permissions in quiz games with Discord roles.<a href="./Quiz Configuration" style="display: inline-block; padding: 3px 20px; background-color: #007bff; color: #fff; text-decoration: none; border: none; border-radius: 4px;">More Info</a>
+There are many things you can change in the quiz game, you can make the bot create a new channel for every new game and manage it automatically. You can change when the game should start and you can also assign permissions in quiz games with Discord roles.<a href="https://github.com/RandomX12/RandomBot/tree/release-1.2.0/docs/3.%20Configurations/Commands%20Configuration" style="display: inline-block; padding: 3px 20px; background-color: #007bff; color: #fff; text-decoration: none; border: none; border-radius: 4px;">More Info</a>
